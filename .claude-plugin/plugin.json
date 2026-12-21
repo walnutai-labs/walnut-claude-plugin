@@ -1,0 +1,38 @@
+{
+  "name": "walnut",
+  "displayName": "Walnut",
+  "version": "0.1.0",
+  "description": "Record, run and fix Walnut test cases (web, API, Android, iOS) from Claude",
+  "author": {
+    "name": "Walnut",
+    "url": "https://github.com/walnutai-labs"
+  },
+  "homepage": "https://github.com/walnutai-labs/walnut-claude-plugin#readme",
+  "repository": "https://github.com/walnutai-labs/walnut-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "walnut",
+    "testing",
+    "test-automation",
+    "qa"
+  ],
+  "icon": "./logo.png",
+  "mcpServers": {
+    "walnut": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "walnut-mcp@0.1.0",
+        "${user_config.walnut_url}"
+      ]
+    }
+  },
+  "userConfig": {
+    "walnut_url": {
+      "type": "string",
+      "title": "Walnut address",
+      "description": "Your Walnut server URL, for example https://qa.wnut.ai/",
+      "required": true
+    }
+  }
+}
