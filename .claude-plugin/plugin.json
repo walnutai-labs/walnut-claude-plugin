@@ -21,15 +21,7 @@
   "mcpServers": {
     "walnut": {
       "type": "http",
-      "url": "${user_config.walnut_url}ai-server/mcp"
-    }
-  },
-  "userConfig": {
-    "walnut_url": {
-      "type": "string",
-      "title": "Walnut address",
-      "description": "Your Walnut server URL, for example https://qa.wnut.ai/",
-      "required": true
+      "url": "https://app.walnutai.ai/ai-server/mcp"
     }
   }
 }
