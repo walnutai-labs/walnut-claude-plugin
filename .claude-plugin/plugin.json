@@ -20,12 +20,8 @@
   "icon": "./logo.png",
   "mcpServers": {
     "walnut": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "walnut-mcp@0.1.0",
-        "${user_config.walnut_url}"
-      ]
+      "type": "http",
+      "url": "${user_config.walnut_url}ai-server/mcp"
     }
   },
   "userConfig": {
