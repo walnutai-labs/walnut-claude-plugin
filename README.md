@@ -11,7 +11,14 @@ an API, on an Android phone or on an iPhone.
 
 ## Set up
 
-Install the plugin. It asks for one value: your Walnut address. There is no key and no token to copy.
+In Claude Code, run these two lines:
+
+```
+/plugin marketplace add walnutai-labs/walnut-claude-plugin
+/plugin install walnut@walnut
+```
+
+It asks for one value: your Walnut address. There is no key and no token to copy.
 
 ## Sign in
 
