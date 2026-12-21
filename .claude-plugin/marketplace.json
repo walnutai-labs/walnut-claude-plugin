@@ -1,0 +1,12 @@
+{
+  "name": "walnut",
+  "owner": { "name": "Walnut", "url": "https://github.com/walnutai-labs" },
+  "metadata": { "description": "Walnut for Claude" },
+  "plugins": [
+    {
+      "name": "walnut",
+      "source": "./",
+      "description": "Record, run and fix Walnut test cases (web, API, Android, iOS) from Claude"
+    }
+  ]
+}
