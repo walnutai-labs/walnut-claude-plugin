@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "walnut",
+  "version": "0.1.0",
+  "description": "Record, run and fix Walnut test cases for web, API, Android and iOS by asking in plain words.",
+  "author": {
+    "name": "Simplify3x",
+    "url": "https://github.com/walnutai-labs"
+  },
+  "homepage": "https://www.npmjs.com/package/walnut-mcp",
+  "repository": "https://github.com/walnutai-labs/walnut-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "walnut",
+    "testing",
+    "test-automation",
+    "qa"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Walnut",
+        "shortDescription": "Record, run and fix test cases",
+        "longDescription": "Walnut is a test automation product. With this plugin you ask in plain words to record a test case on a web page, an API, an Android phone or an iPhone, to run it, and to fix the step that fails. You can also open a test case saved in Walnut, change its steps or test data, start an execution and read its result. The plugin works with the Walnut Connector on your computer, so it is for desktop use. The first time you ask for something, Walnut opens its own page and asks you to sign in.",
+        "developerName": "Simplify3x",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Record test cases",
+          "Run and fix test cases",
+          "Read and change Walnut test data"
+        ],
+        "websiteURL": "https://www.walnutai.ai/",
+        "supportURL": "https://github.com/walnutai-labs/walnut-claude-plugin/issues",
+        "privacyPolicyURL": "https://github.com/walnutai-labs/walnut-claude-plugin/blob/main/PRIVACY.md",
+        "defaultPrompt": [
+          "Record a Walnut test case for my web page",
+          "Run my Walnut test case and fix the failing step"
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md"
+    }
+  }
+}
