@@ -8,7 +8,7 @@
     "url": "https://github.com/walnutai-labs"
   },
   "homepage": "https://github.com/walnutai-labs/walnut-claude-plugin#readme",
-  "privacyPolicyUrl": "https://www.walnutai.ai/privacy-policy",
+  "privacyPolicyUrl": "https://github.com/walnutai-labs/walnut-claude-plugin/blob/main/PRIVACY.md",
   "repository": "https://github.com/walnutai-labs/walnut-claude-plugin",
   "license": "MIT",
   "keywords": [
