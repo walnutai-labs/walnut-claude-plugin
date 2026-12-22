@@ -14,7 +14,7 @@ an API, on an Android phone or on an iPhone.
 In Claude Code, run these two lines:
 
 ```
-/plugin marketplace add walnutai-labs/walnut-claude-plugin
+/plugin marketplace add walnutai-labs/walnut-plugins
 /plugin install walnut@walnut
 ```
 
