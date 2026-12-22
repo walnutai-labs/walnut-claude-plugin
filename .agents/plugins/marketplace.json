@@ -1,0 +1,20 @@
+{
+  "name": "walnut",
+  "interface": {
+    "displayName": "Walnut"
+  },
+  "plugins": [
+    {
+      "name": "walnut",
+      "source": {
+        "source": "local",
+        "path": "./plugins/walnut"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
