@@ -8,7 +8,7 @@
     "url": "https://github.com/walnutai-labs"
   },
   "homepage": "https://www.npmjs.com/package/walnut-mcp",
-  "repository": "https://github.com/walnutai-labs/walnut-claude-plugin",
+  "repository": "https://github.com/walnutai-labs/walnut-plugins",
   "license": "MIT",
   "keywords": [
     "walnut",
@@ -30,8 +30,8 @@
           "Read and change Walnut test data"
         ],
         "websiteURL": "https://www.walnutai.ai/",
-        "supportURL": "https://github.com/walnutai-labs/walnut-claude-plugin/issues",
-        "privacyPolicyURL": "https://github.com/walnutai-labs/walnut-claude-plugin/blob/main/PRIVACY.md",
+        "supportURL": "https://github.com/walnutai-labs/walnut-plugins/issues",
+        "privacyPolicyURL": "https://github.com/walnutai-labs/walnut-plugins/blob/main/PRIVACY.md",
         "defaultPrompt": [
           "Record a Walnut test case for my web page",
           "Run my Walnut test case and fix the failing step"
