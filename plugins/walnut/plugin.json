@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "description": "Record, run and fix Walnut test cases for web, API, Android and iOS by asking in plain words.",
   "author": {
-    "name": "Simplify3x",
+    "name": "WalnutAi",
     "url": "https://github.com/walnutai-labs"
   },
   "homepage": "https://www.npmjs.com/package/walnut-mcp",
@@ -22,7 +22,7 @@
         "displayName": "Walnut",
         "shortDescription": "Record, run and fix test cases",
         "longDescription": "Walnut is a test automation product. With this plugin you ask in plain words to record a test case on a web page, an API, an Android phone or an iPhone, to run it, and to fix the step that fails. You can also open a test case saved in Walnut, change its steps or test data, start an execution and read its result. The plugin works with the Walnut Connector on your computer, so it is for desktop use. The first time you ask for something, Walnut opens its own page and asks you to sign in.",
-        "developerName": "Simplify3x",
+        "developerName": "WalnutAi",
         "category": "Developer Tools",
         "capabilities": [
           "Record test cases",
